@@ -1,0 +1,42 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# Android / Gradle
+android/**/.gradle/
+android/**/build/
+android/**/local.properties
+local.properties
+*.apk
+*.aab
+*.dex
+*.class
+
+# Keep the release APK tracked
+!release/*.apk
+
+# Keil MDK build outputs
+firmware/MDK-ARM/foc 01/
+firmware/MDK-ARM/Listings/
+firmware/MDK-ARM/Objects/
+firmware/MDK-ARM/*.uvguix.*
+firmware/MDK-ARM/*.log
+firmware/MDK-ARM/*.lst
+firmware/MDK-ARM/*.map
+firmware/MDK-ARM/*.htm
+firmware/MDK-ARM/*.dep
+firmware/MDK-ARM/*.crf
+firmware/MDK-ARM/*.o
+firmware/MDK-ARM/*.d
+*.bak
+
+# Local test/build artifacts
+build/
+host-test/
+*.tmp
+*.log

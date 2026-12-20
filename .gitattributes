@@ -1,0 +1,29 @@
+* text=auto
+
+*.c text
+*.h text
+*.md text
+*.txt text
+*.gradle text
+*.properties text
+*.xml text
+*.java text
+*.s text
+*.ioc text
+*.uvprojx text
+*.uvoptx text
+*.py text
+*.ps1 text
+
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+gradlew.bat text eol=crlf
+
+*.pdf binary
+*.zip binary
+*.epro2 binary
+*.xlsx binary
+*.jar binary
+*.apk binary
+*.hex text
